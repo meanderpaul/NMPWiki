@@ -1,6 +1,6 @@
 async function fetchYouTubeData() {
     const apiKey = 'YOUR_YOUTUBE_API_KEY'; // Your API key
-    const channelId = 'UC7TwsyeTrpcklktLkwB4FYA'; // Replace with the actual channel ID
+    const channelId = 'UCKSGsloyMpiQlfr5ZCoB3eQ'; // Replace with the actual channel ID
     const searchUrl = 'https://www.googleapis.com/youtube/v3/search';
     const searchParams = new URLSearchParams({
         part: 'snippet',
