@@ -1,5 +1,5 @@
 async function fetchYouTubeData() {
-    const apiKey = 'YOUR_YOUTUBE_API_KEY';
+    const apiKey = 'YOUR_YOUTUBE_API_KEY'; // Your API key
     const searchUrl = 'https://www.googleapis.com/youtube/v3/search';
     const searchParams = new URLSearchParams({
         q: 'Nordic Mythology Podcast',
