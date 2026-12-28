@@ -1,10 +1,38 @@
 [
   {
     "name": "Adam Bierstedt",
-    "episodes": 1
+    "episodes": 2
   },
   {
     "name": "Amelia Roberts",
+    "episodes": 1
+  },
+  {
+    "name": "Ariya Theprangsimankul",
+    "episodes": 1
+  },
+  {
+    "name": "Arngrimur Vidalin",
+    "episodes": 1
+  },
+  {
+    "name": "Ben Raffield",
+    "episodes": 1
+  },
+  {
+    "name": "Benjamin Raffield",
+    "episodes": 1
+  },
+  {
+    "name": "Brad Marshall",
+    "episodes": 2
+  },
+  {
+    "name": "Carolyne Larrington",
+    "episodes": 1
+  },
+  {
+    "name": "Cat Jarman",
     "episodes": 1
   },
   {
@@ -12,11 +40,31 @@
     "episodes": 1
   },
   {
+    "name": "Chris Aston",
+    "episodes": 1
+  },
+  {
+    "name": "Christopher Juul",
+    "episodes": 1
+  },
+  {
     "name": "Clare Downham",
     "episodes": 1
   },
   {
+    "name": "Dan",
+    "episodes": 2
+  },
+  {
+    "name": "Dan Coultas",
+    "episodes": 1
+  },
+  {
     "name": "Devon Rawlings",
+    "episodes": 1
+  },
+  {
+    "name": "Dr  Basil Arnould Price",
     "episodes": 1
   },
   {
@@ -32,11 +80,23 @@
     "episodes": 1
   },
   {
+    "name": "Dr Leszek Gardela",
+    "episodes": 1
+  },
+  {
     "name": "Dr Mathias Nordvig",
+    "episodes": 2
+  },
+  {
+    "name": "Dr Roderick Dale",
     "episodes": 1
   },
   {
     "name": "Ed Gamester",
+    "episodes": 2
+  },
+  {
+    "name": "Eirik Westcoat",
     "episodes": 1
   },
   {
@@ -45,10 +105,34 @@
   },
   {
     "name": "Ema Tenns Rimstad",
+    "episodes": 2
+  },
+  {
+    "name": "Emma Boast",
+    "episodes": 1
+  },
+  {
+    "name": "Emma Thompson",
+    "episodes": 2
+  },
+  {
+    "name": "Espen Winther",
     "episodes": 1
   },
   {
     "name": "Faber Horbach",
+    "episodes": 1
+  },
+  {
+    "name": "Felix Lummer",
+    "episodes": 1
+  },
+  {
+    "name": "Giorgia Sottotetti",
+    "episodes": 1
+  },
+  {
+    "name": "Hamish Lamley",
     "episodes": 1
   },
   {
@@ -69,7 +153,27 @@
   },
   {
     "name": "Jonas Lorentzen",
-    "episodes": 2
+    "episodes": 3
+  },
+  {
+    "name": "Jonathan Barendsma",
+    "episodes": 1
+  },
+  {
+    "name": "Josh Rood",
+    "episodes": 1
+  },
+  {
+    "name": "Jsa Hrgeir Rood",
+    "episodes": 1
+  },
+  {
+    "name": "Julian Post Melbye",
+    "episodes": 1
+  },
+  {
+    "name": "Kai Uwe Faust",
+    "episodes": 1
   },
   {
     "name": "Katie Beard",
@@ -80,7 +184,35 @@
     "episodes": 1
   },
   {
+    "name": "Kim Diaz Holm",
+    "episodes": 1
+  },
+  {
     "name": "Kjell Braatan",
+    "episodes": 1
+  },
+  {
+    "name": "Kri Plsson",
+    "episodes": 1
+  },
+  {
+    "name": "Liam Waters",
+    "episodes": 1
+  },
+  {
+    "name": "Luciano Pezzoli",
+    "episodes": 2
+  },
+  {
+    "name": "Magnus Bruun",
+    "episodes": 1
+  },
+  {
+    "name": "Mags",
+    "episodes": 2
+  },
+  {
+    "name": "Margrethe Havgar",
     "episodes": 1
   },
   {
@@ -88,7 +220,15 @@
     "episodes": 1
   },
   {
+    "name": "Michaela Maass",
+    "episodes": 1
+  },
+  {
     "name": "Natalie Hopwood",
+    "episodes": 1
+  },
+  {
+    "name": "Nicole DeRushie",
     "episodes": 1
   },
   {
@@ -100,11 +240,47 @@
     "episodes": 1
   },
   {
+    "name": "Peter Franzn",
+    "episodes": 1
+  },
+  {
+    "name": "Phil McEwan",
+    "episodes": 1
+  },
+  {
     "name": "Prof  Gsli Sigursson",
     "episodes": 1
   },
   {
     "name": "Prof  James Montgomery",
+    "episodes": 1
+  },
+  {
+    "name": "Prof Terry Gunnell",
+    "episodes": 1
+  },
+  {
+    "name": "Professor Howard Williams",
+    "episodes": 1
+  },
+  {
+    "name": "Raurigh Dale",
+    "episodes": 1
+  },
+  {
+    "name": "Rebeca Franco Valle",
+    "episodes": 1
+  },
+  {
+    "name": "Richard Wakeman",
+    "episodes": 1
+  },
+  {
+    "name": "Rnahild",
+    "episodes": 1
+  },
+  {
+    "name": "Ross Downing",
     "episodes": 1
   },
   {
@@ -116,7 +292,19 @@
     "episodes": 1
   },
   {
+    "name": "Ryan Eckerson",
+    "episodes": 1
+  },
+  {
+    "name": "Sean Parry",
+    "episodes": 1
+  },
+  {
     "name": "Sif Brookes",
+    "episodes": 1
+  },
+  {
+    "name": "Simon Trafford",
     "episodes": 1
   },
   {
@@ -124,7 +312,19 @@
     "episodes": 1
   },
   {
+    "name": "Tank Tolman",
+    "episodes": 1
+  },
+  {
     "name": "Thorir Jonsson Hrundal",
+    "episodes": 1
+  },
+  {
+    "name": "Tom Cox",
+    "episodes": 1
+  },
+  {
+    "name": "Tom Robinson",
     "episodes": 1
   },
   {
